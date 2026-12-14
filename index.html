@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comments Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="page-header">
+        <h1>Comments Manager</h1>
+        <p>Manage and view all comments</p>
+      </header>
+
+      <section class="form-section">
+        <h2>Add New Comment</h2>
+
+        <form id="commentForm">
+          <input type="text" id="name" placeholder="Enter your name" required />
+
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <textarea
+            id="body"
+            placeholder="Write your comment..."
+            required
+          ></textarea>
+
+          <button type="submit">Add Comment</button>
+        </form>
+      </section>
+
+      <section class="comments-section">
+        <h2>All Comments</h2>
+        <div id="commentsList" class="comments-list"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
